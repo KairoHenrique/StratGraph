@@ -1,3 +1,5 @@
+<p align="center"><b>🇧🇷 Português</b> · <a href="README.en.md">🇺🇸 English</a> · <a href="README.es.md">🇪🇸 Español</a></p>
+
 # StratGraph
 
 Otimização de rotas estratégicas em mapas de jogos digitais modelados como **Dígrafos Ponderados Expandidos em Camadas**, equilibrando tempo/dificuldade física de travessia, desvio estratégico para obtenção de arma (*power-up* $L_0 \to L_1$) e coleta de itens com execução estilo **TAS (*Tool-Assisted Speedrun*)**.
